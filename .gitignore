@@ -1,0 +1,159 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environment
+venv/
+env/
+ENV/
+.venv
+.pytest_cache/
+.coverage
+htmlcov/
+*.cover
+*.py,cover
+.hypothesis/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# Machine Learning Models
+ml_model/saved_models/*.pth
+ml_model/saved_models/*.pt
+ml_model/saved_models/*.h5
+ml_model/saved_models/*.pkl
+ml_model/saved_models/*.joblib
+spark_ml/spark_models/*/
+*.model
+*.bin
+
+# Data Files
+data/raw/*.csv
+data/raw/*.txt
+data/processed/*.csv
+data/processed/*.txt
+data/processed/*.pkl
+data/processed/*.parquet
+*.data
+*.h5
+
+# Logs
+*.log
+logs/
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Environment Variables
+.env
+.env.local
+.env.*.local
+*.env
+
+# Secrets
+*.pem
+*.key
+secrets/
+credentials/
+
+# Temporary Files
+tmp/
+temp/
+*.tmp
+*.temp
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Spark
+spark-warehouse/
+metastore_db/
+derby.log
+
+# Flink
+flink-web-runtime/
+.checkpoints/
+.savepoints/
+
+# Kafka
+kafka-logs/
+zookeeper-data/
+
+# HDFS
+hdfs-data/
+
+# Redis
+redis-data/
+dump.rdb
+appendonly.aof
+
+# PostgreSQL
+*.sql.gz
+
+# Build
+*.spec
+*.manifest
+
+# Coverage
+coverage.xml
+.coverage.*
+
+# MyPy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Pyright
+.pyrightcache/
+
+# Ruff
+.ruff_cache/
+
+# Node (for visualization frontend)
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Documentation
+docs/_build/
+*.ipynb_checkpoints
+
+# Test
+.tox/
+.nox/
+
+# Backup files
+*.bak
+*.backup
+*.old
